@@ -48,25 +48,24 @@ desc_stats <- function(x, na.rm = TRUE) {
   
   # Calculate mode (most frequent value)
   calc_mode <- function(v) {
-    uniq_v <- unique(v)
-    tab <- tabulate(match(v, uniq_v))
-    uniq_v[which.max(tab)]
+    tab <- table(v)
+    as.numeric(names(tab)[which.max(tab)])
   }
   
   # Calculate all statistics
   stats <- list(
     n = length(x),
-    mean = mean(x, na.rm = FALSE),
-    median = median(x, na.rm = FALSE),
+    mean = mean(x),
+    median = median(x),
     mode = calc_mode(x),
-    sd = sd(x, na.rm = FALSE),
-    variance = var(x, na.rm = FALSE),
-    min = min(x, na.rm = FALSE),
-    max = max(x, na.rm = FALSE),
-    range = max(x, na.rm = FALSE) - min(x, na.rm = FALSE),
-    q1 = quantile(x, probs = 0.25, na.rm = FALSE, names = FALSE),
-    q3 = quantile(x, probs = 0.75, na.rm = FALSE, names = FALSE),
-    iqr = IQR(x, na.rm = FALSE)
+    sd = sd(x),
+    variance = var(x),
+    min = min(x),
+    max = max(x),
+    range = max(x) - min(x),
+    q1 = quantile(x, probs = 0.25, names = FALSE),
+    q3 = quantile(x, probs = 0.75, names = FALSE),
+    iqr = IQR(x)
   )
   
   class(stats) <- c("desc_stats", "list")
