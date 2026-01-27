@@ -1,0 +1,13 @@
+# R package build artifacts
+*.tar.gz
+*.Rcheck/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user
+
+# Temporary files
+*~
+*.swp
+*.swo

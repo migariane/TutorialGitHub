@@ -1,0 +1,13 @@
+Package: TutorialGitHub
+Type: Package
+Title: Basic Descriptive Statistics
+Version: 0.1.0
+Authors@R: person("Miguel Angel", "Luque Fernandez", 
+    email = "miguel-angel.luque@lshtm.ac.uk",
+    role = c("aut", "cre"))
+Description: A basic R package for computing descriptive statistics including 
+    mean, median, mode, standard deviation, variance, range, and quartiles.
+    This package is designed for teaching GitHub and R package development.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.0.0
