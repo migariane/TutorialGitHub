@@ -86,6 +86,16 @@ Output:
 
 - **Handles missing values**: Both functions support `na.rm` parameter to handle missing data
 
+### Author 
+
+- Miguel Ángel Luque 
+- Maria Eugenia Velasco
+
+### Affiliation
+
+- Departament of Statistic and Operations Reseach, University of Granada.
+
+
 ### License
 
 MIT License - see LICENSE file for details
